@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="">
+    </head>
+    <body>
+        
+
+        <h1>Login form</h1>
+
+        {%if messages%}
+            {%for msg in messages%}
+               <h1>{{msg}}</h2>
+            {%endfor%}
+        {%endif%}
+
+        <form method="post">
+            {% csrf_token %}
+            Username: <input type="text"   name="uname" placeholder="Enter username" required> <br><br>
+             
+            password: <input type="password"   name="pwd" placeholder="Enter password" required> <br><br>
+
+            <input type="submit" value="Login">
+
+         </form>
+
+
+
+
+
+        <script src="" async defer></script>
+    </body>
+</html>
